@@ -1,3 +1,5 @@
+## Group discussion
+## Repository software analysis
 ### Platform-Name CKAN
 #### Language of codebase:
 Python and JavaScript
@@ -46,4 +48,6 @@ Good citation support
 #### Major weaknesses:
 ...
 #### Potential path to implementation:
+...
+## Repository software: Decision
 ...
