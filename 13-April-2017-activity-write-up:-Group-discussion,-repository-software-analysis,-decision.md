@@ -41,5 +41,5 @@ Good citation support
 ...
 #### Potential path to implementation:
 ...
-## Repository software: Decision
+## Repository software decision
 The group as a whole is interested in using CKAN. We have gleaned some basic information from a review of the product websites, such as the fact that the kinds of datasets we may collect can be accomodated by CKAN, for example. However, as a result of our lack of extensive software development or other specialized knowledge, our interest in CKAN is based to a significant extent on the fact that the website detailing the features of this software seems to us more accessible. CKAN also seems to be more frequently employed for government and civic data (similar to our project's data), while Dataverse is geared toward research data.
