@@ -39,13 +39,13 @@ so as to help other researchers who might be conducting studies in similar popul
 
 **#4 Describe the author of a dataset**
 
-As so administrator of the repository,
+As an administrator of the repository,
 I want authority control for the institutional affiliations of the dataset producers,
 so we can accurately track where our data is coming from and possibly ask those institutions for funding.
 
-**How to satisfy?** Assuming the data will be added to the repository by administrators (not self-deposited), we will need to have a well defined list of institutional affiliations as well as a process for adding new institutions to the list.
+**How to satisfy?** Assuming the data will be added to the repository by administrators (not self-deposited), we will need to have a well-defined list of institutional affiliations as well as a process for adding new institutions to the list.
 
 **What choices do these stories help clarify/obscure?**
 * Providing mapping or other locational functionality will likely be attractive to casual/community users in particular. Will this be useful to policymakers/researchers as well?
 * Some depositors may wish to provide voluminous metadata that is useful to only a small subset of users. This clarifies that we will have to present metadata in a way that is findable, but not overwhelming or distracting to users who do not need it.
-* The needs of the administrator clarifies that features will depend in part on workflows and responsibilities among repository staff and/or depositors.
+* The needs of the administrator clarify that features will depend in part on workflows and responsibilities among repository staff and/or depositors.
