@@ -103,6 +103,6 @@ Decisions regarding items to be removed from the collection will be guided prima
 * The item is in a format enabling only a low level of preservation support
 * The item lacks significant, direct relation to local food systems
 Data depositors will be contacted after a weeding decision has been made and will be given 90 days to appeal. Data providers are responsible for keeping their contact information up to date.
-## Reflection
+## Reflection on the activity
 Determining some aspects of this deposit policy felt somewhat arbitrary. For example, the imposition of a maximum size on deposits at 100 MB seemed somewhat hypothetical, as the biggest dataset we’ve encountered so far in our collection scope is 2 MB. Detailing specific digital preservation actions also seemed somewhat arbitrary given our lack of actual physical infrastructure. In this case, we adopted a best-practices scenario that seemed realistic based on what we imagined a “standard” data storage infrastructure might look like. 
 
