@@ -6,7 +6,7 @@ Similar to a dropbox system, data will be uploadable via a deposit form. The for
 
 **How will you provide a receipt to users? What kind of information should this receipt include?**
 
-Users will receive an automated email to the address they provided in the deposit form. The email will include all of the metadata they included in the form, a pdf copy of the repository’s Terms of Service, and a brief “Thank you for using the Local Food Systems Repository, your information will be processed in the order it was received. Please email us at contactus@lfs.org with any questions/comments/concerns.” sort of statement.
+Users will receive an automated email to the address they provided in the deposit form. The email will include all of the metadata they included in the form, a pdf copy of the repository’s Terms of Service, and a brief “Thank you for using the Local Food Systems Repository, your information will be processed in the order it was received. Please email us at contactus@lfs.org with any questions/comments/concerns” sort of statement.
 
 **How will you identify confidential/private information contained in this data? What is your policy for removing/redacting/protecting this kind of content?**
 
@@ -55,7 +55,7 @@ Our normalization process includes the following steps:
 Data will be stored and served as a CSV file. Geographic data may also be provided as a KML file if there is user need.
 
 **How will you record, store, and provide end-users information about what changes you've made to a dataset?**
-Our metadata will include a last_updated field to show the date the latest version was created, as this provides the user with more information than a version number that does not indicate recency. If there are major changes made to a dataset (e.g. major errors corrected), a description will be provided to users of the changes.
+Our metadata will include a last_updated field to show the date the latest version was created, as this provides the user with more information than a version number that does not indicate recency. Dataset history will be tracked internally, and if there are major changes made to a dataset (e.g. major errors corrected), a description will be provided to users.
 
 ## Licenses
 
