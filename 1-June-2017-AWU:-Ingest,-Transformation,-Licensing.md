@@ -55,7 +55,7 @@ Our normalization process includes the following steps:
 Data will be stored and served as a CSV file. Geographic data may also be provided as a KML file if there is user need.
 
 **How will you record, store, and provide end-users information about what changes you've made to a dataset?**
-Our metadata will include a last_updated field to show the date the latest version was created, as this provides the user with more information than a version number that does not indicate recency. Dataset history will be tracked internally, and if there are major changes made to a dataset (e.g. major errors corrected), a description will be provided to users.
+Our metadata will include a last_updated field to show the date the latest version was created, as this provides the user with more information than a version number that does not indicate recency. Dataset history will be tracked internally, and if there are major changes made to a dataset (e.g. major errors corrected), a description will be provided to users. Dataset change history will be tracked by the repository.
 
 ## Licenses
 
