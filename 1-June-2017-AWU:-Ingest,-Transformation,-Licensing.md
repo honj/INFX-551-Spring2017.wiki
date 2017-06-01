@@ -57,7 +57,7 @@ Data will be stored and served as a CSV file. Geographic data may also provided 
 **How will you record, store, and provide end-users information about what changes you've made to a dataset?**
 Our metadata will include a last_updated field to show the date the latest version was created, as this provides the user with more information than a version number that does not indicate recency. If there are major changes made to a dataset (e.g. major errors corrected), a description will be provided to users of the changes.
 
-**Licenses** 
+## Licenses
 
 **What licenses will you attach to a dataset, and why? Will you make any exceptions?**
 
