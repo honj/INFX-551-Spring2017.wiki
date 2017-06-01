@@ -63,4 +63,13 @@ Our metadata will include a last_updated field to show the date the latest versi
 
 Since our data sources are diverse, we will follow the following policy:
 * For data that is ingested from another repository, the original license - or lack thereof - will be retained.
-* For user-provided data that does not have a license, the [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) license will be attached by default unless a user requests otherwise. This is a fairly conservative choice that still allows for re-use, but not commercial use. As our repository aims for use and re-use of data, we encourage users to apply licenses that open the data to the greatest degree possible. 
+* For user-provided data that does not have a license, the [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) license will be attached by default unless a user requests otherwise. This is a fairly conservative choice that still allows for re-use, but not commercial use. As our repository aims for use and re-use of data, we encourage users to apply licenses that open the data to the greatest degree possible.
+* Our terms of service and deposit form will inform users of their choices regarding licenses.
+
+
+## Discussion
+
+Many of the design decisions for this activity seemed relatively straightforward, and we quickly came to agreement on most of them. A few areas with lingering questions:
+* Since our data comes from diverse sources, this means that there are caveats in a number of our processes. For example, we would want to retain codebooks for datasets that have them, which precludes certain kinds of data normalization. In general, we err on the side of preserving more information.
+* We realized that this activity expanded our required metadata fields, and so we will want to revisit our metadata schema to ensure it makes sense with the policies in this write-up.
+* None of us are very familiar with Creative Commons licenses. While we would like to make our data as open as possible for re-use, we imagine many users might hesitate to provide their data to be used for commercial purposes. The choice of the CC 4.0 license was based on the default license application on datasets from the Falling Fruit data collection, which one of our team members is familiar with. However, we would need to investigate licensing options more carefully.
